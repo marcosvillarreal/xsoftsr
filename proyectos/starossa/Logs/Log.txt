@@ -75,547 +75,6 @@
 
 
 
-Fletero.nombre ,idVendedor,EstVdor.numero,EstVdor.nombre ,idCtacte,ctacte,nomcliente,idcategoria ,idrubro,EstRubro.numero,EstRubro.nombre ,idvariedad,codvariedad,nomvariedad,cdireccion,sucursal,nomsucursal INTO CURSOR ZsrAuxiliar READWRITE Error :       
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-1806 Ultimo Alias Activo: ESTVARIEDAD Ultimo registro:          1  DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000J4ZT01AS.TMP Ultimo Control activo:  VENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
-03-09-2025 08:32:22 , Error: SQL: no se encuentra la columna 'CTACTE'. Linea : SELECT fecha ,Idarticulo,STR(NVL(EstProducto.numero,0)) as codigo,NVL(EstProducto.nombre,SPACE(30)) as articulo ,NVL(EstProducto.codalfa,'') as codalfa ,NVL(EstProducto.idesta
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-do,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstProveed.cnombre as nomProvArt ,idFletero,NVL(EstFletero.numero,0) as codfletero,NVL(EstFletero.nombre,SPACE(30)) as nomfletero ,idVendedor,NVL(EstVdor.numero,0) as CodVendedor,NVL(
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-EstVdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,ctacte,nomcliente,idcategoria ,idrubro,NVL(EstRubro.numero,0) as codrubro,NVL(EstRubro.nombre ,SPACE(30)) as nomrubro ,idvariedad,NVL(EstVariedad.numero,0) as codvariedad,NVL(EstVariedad.nombre,SPACE(30)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-) as nomvariedad ,cdireccion ,Idcovertura,NVL(EstCover.numero,0) as CodCovertura,NVL(EstCover.nombre,SPACE(30)) as nomcovertura ,idsectorvta,sectorruta,NVL(EstSectorVta.numero,0) as codsector,NVL(EstSectorVta.nombre,SPACE(30)) as nomsector ,SUM(Boniciva)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- as Boniciva,SUM(Bonisiva) as Bonisiva,SUM(Bonificacion) as Bonificacion ,SUM(unidades) as Unidades,SUM(CanBultos) as CanBultos,SUM(internos) as Internos ,SUM(Vtakilos) as VtaKilos,SUM(VtaLitros) as VtaLitros,SUM(netosinbonificar) as netosinbonificar ,SU
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-M(totalNG) as TotalNG,SUM(promocion) as promocion,SUM(ImporteFinal) as ImporteFinal ,SUM(costosiva) as CostoSiva,SUM(costoCiva) as CostoCiva ,SUM(fac_a) as fac_a,SUM(nc_a) as nc_a,SUM(fac_b) as fac_b,SUM(nc_b) as nc_b ,SUM(Netogravado) as NetoGravado FRO
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -624,6 +83,14 @@ M(totalNG) as TotalNG,SUM(promocion) as promocion,SUM(ImporteFinal) as ImporteFi
 
 
 M &lcAlias LEFT JOIN EstRubro ON idrubro = EstRubro.id LEFT JOIN EstVdor ON idvendedor = EstVdor.id LEFT JOIN EstProducto ON idarticulo = EstProducto.id LEFT JOIN EstProveed ON idprovart= EstProveed.id LEFT JOIN EstFletero ON idfletero = EstFletero.id GR
+
+
+
+
+
+
+
+
 
 
 
@@ -779,7 +246,23 @@ OUP BY fecha,idmaopera,numcomp,cabrevia,clasecomp,abrevia,codclasevalor,cuit ,pr
 
 
 
+
+
+
+
+
+
+
+
 letero.numero,EstFletero.nombre ,idVendedor,EstVdor.numero,EstVdor.nombre ,idCtacte,ctacte,nomcliente,idcategoria ,idrubro,EstRubro.numero,EstRubro.nombre ,idvariedad,codvariedad,nomvariedad,cdireccion,sucursal,nomsucursal INTO CURSOR ZsrAuxiliar READWRI
+
+
+
+
+
+
+
+
 
 
 
@@ -935,7 +418,23 @@ TE Error :       1806 Ultimo Alias Activo: ESTVARIEDAD Ultimo registro:         
 
 
 
+
+
+
+
+
+
+
+
 1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstProveed.cnombre as nomProvArt ,idFletero,NVL(EstFletero.numero,0) as codfletero,NVL(EstFletero.nombre,SPACE(30)) as nomfletero ,idVendedor,NVL(EstVdor.numero,0) as CodVendedor,NVL(Est
+
+
+
+
+
+
+
+
 
 
 
@@ -1089,7 +588,23 @@ Vdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,NVL(EstCliente.cnumero,'') as ct
 
 
 
+
+
+
+
+
+
+
+
 ro,0) as codvariedad,NVL(EstVariedad.nombre,SPACE(30)) as nomvariedad ,Idcovertura,NVL(EstCover.numero,0) as CodCovertura,NVL(EstCover.nombre,SPACE(30)) as nomcovertura ,idsectorvta,sectorruta,NVL(EstSectorVta.numero,0) as codsector,NVL(EstSectorVta.nomb
+
+
+
+
+
+
+
+
 
 
 
@@ -1243,7 +758,23 @@ re,SPACE(30)) as nomsector ,SUM(Boniciva) as Boniciva,SUM(Bonisiva) as Bonisiva,
 
 
 
+
+
+
+
+
+
+
+
 netosinbonificar) as netosinbonificar ,SUM(totalNG) as TotalNG,SUM(promocion) as promocion,SUM(ImporteFinal) as ImporteFinal ,SUM(costosiva) as CostoSiva,SUM(costoCiva) as CostoCiva ,SUM(fac_a) as fac_a,SUM(nc_a) as nc_a,SUM(fac_b) as fac_b,SUM(nc_b) as 
+
+
+
+
+
+
+
+
 
 
 
@@ -1397,7 +928,23 @@ nc_b ,SUM(Netogravado) as NetoGravado FROM &lcAlias LEFT JOIN EstRubro ON idrubr
 
 
 
+
+
+
+
+
+
+
+
 stFletero ON idfletero = EstFletero.id LEFT JOIN EstCliente ON idctacte = EstCliente.id GROUP BY fecha,idmaopera,numcomp,cabrevia,clasecomp,abrevia,codclasevalor,cuit ,preunitario,Idarticulo,EstProducto.numero,EstProducto.nombre,pesable,EstProducto.peso 
+
+
+
+
+
+
+
+
 
 
 
@@ -1551,7 +1098,23 @@ stFletero ON idfletero = EstFletero.id LEFT JOIN EstCliente ON idctacte = EstCli
 
 
 
+
+
+
+
+
+
+
+
 ad,codvariedad,nomvariedad,cdireccion,sucursal,nomsucursal INTO CURSOR ZsrAuxiliar READWRITE Error :          1 Ultimo Alias Activo: ESTCTACTE Ultimo registro:          1  DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000J4ZT01OP.TMP Ultimo Control activo:  V
+
+
+
+
+
+
+
+
 
 
 
@@ -1705,7 +1268,23 @@ ENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 
 
 
+
+
+
+
+
+
+
+
 destado,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstProveed.cnombre as nomProvArt ,idFletero,NVL(EstFletero.numero,0) as codfletero,NVL(EstFletero.nombre,SPACE(30)) as nomfletero ,idVendedor,NVL(EstVdor.numero,0) as CodVendedor
+
+
+
+
+
+
+
+
 
 
 
@@ -1857,7 +1436,23 @@ destado,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstP
 
 
 
+
+
+
+
+
+
+
+
 dad.numero,0) as codvariedad,NVL(EstVariedad.nombre,SPACE(30)) as nomvariedad ,Idcovertura,NVL(EstCover.numero,0) as CodCovertura,NVL(EstCover.nombre,SPACE(30)) as nomcovertura ,idsectorvta,sectorruta,NVL(EstSectorVta.numero,0) as codsector,NVL(EstSector
+
+
+
+
+
+
+
+
 
 
 
@@ -2009,7 +1604,23 @@ Vta.nombre,SPACE(30)) as nomsector ,SUM(Boniciva) as Boniciva,SUM(Bonisiva) as B
 
 
 
+
+
+
+
+
+
+
+
 ros,SUM(netosinbonificar) as netosinbonificar ,SUM(totalNG) as TotalNG,SUM(promocion) as promocion,SUM(ImporteFinal) as ImporteFinal ,SUM(costosiva) as CostoSiva,SUM(costoCiva) as CostoCiva ,SUM(fac_a) as fac_a,SUM(nc_a) as nc_a,SUM(fac_b) as fac_b,SUM(n
+
+
+
+
+
+
+
+
 
 
 
@@ -2161,6 +1772,14 @@ c_b) as nc_b ,SUM(Netogravado) as NetoGravado FROM &lcAlias LEFT JOIN EstRubro O
 
 
 
+
+
+
+
+
+
+
+
 T JOIN EstFletero ON idfletero = EstFletero.id LEFT JOIN EstCliente ON idctacte = EstCliente.id GROUP BY fecha,idmaopera,numcomp,cabrevia,clasecomp,abrevia,codclasevalor,cuit ,preunitario,Idarticulo,EstProducto.numero,EstProducto.nombre,pesable,EstProduc
 
 
@@ -2237,7 +1856,23 @@ T JOIN EstFletero ON idfletero = EstFletero.id LEFT JOIN EstCliente ON idctacte 
 
 
 
+
+
+
+
+
+
+
+
 to.peso ,EstProducto.codartprod ,IdProveedor,EstProveed.cnumero,EstProveed.cnombre ,idFletero,EstFletero.numero,EstFletero.nombre ,idVendedor,EstVdor.numero,EstVdor.nombre ,idCtacte,ctacte,nomcliente,idcategoria ,idrubro,EstRubro.numero,EstRubro.nombre ,
+
+
+
+
+
+
+
+
 
 
 
@@ -2389,8 +2024,24 @@ idvariedad,codvariedad,nomvariedad,cdireccion,sucursal,nomsucursal INTO CURSOR Z
 
 
 
+
+
+
+
+
+
+
+
 ctivo:  VENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 03-09-2025 08:52:52 , Error: SQL: no se encuentra la columna 'IDSECTOR'. Linea : SELECT COUNT(idvendedor) as c_vendedor ,COUNT(idrubro) as c_rubro, COUNT(idarticulo) as c_articulo ,COUNT(idfletero) as c_fletero, count(idcovertura) as c_covertura ,COUNT(i
+
+
+
+
+
+
+
+
 
 
 
@@ -2540,8 +2191,24 @@ dsector) as c_sector,COUNT(idvariedad) as c_variedad FROM CsrEstadistica INTO CU
 
 
 
+
+
+
+
+
+
+
+
 ctivo:  VENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 03-09-2025 08:53:54 , Error: SQL: no se encuentra la columna 'IDSECTORVTA'. Linea : SELECT fecha ,Idarticulo,STR(NVL(EstProducto.numero,0)) as codigo,NVL(EstProducto.nombre,SPACE(30)) as articulo ,NVL(EstProducto.codalfa,'') as codalfa ,NVL(EstProducto.i
+
+
+
+
+
+
+
+
 
 
 
@@ -2689,7 +2356,23 @@ destado,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstP
 
 
 
+
+
+
+
+
+
+
+
 ,NVL(EstVdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,NVL(EstCliente.cnumero,'') as ctacte, NVL(EstCliente.cnombre,SPACE(30)) as nomcliente ,idrubro,NVL(EstRubro.numero,0) as codrubro,NVL(EstRubro.nombre ,SPACE(30)) as nomrubro ,idvariedad,NVL(EstVarie
+
+
+
+
+
+
+
+
 
 
 
@@ -2837,7 +2520,23 @@ dad.numero,0) as codvariedad,NVL(EstVariedad.nombre,SPACE(30)) as nomvariedad ,I
 
 
 
+
+
+
+
+
+
+
+
 Vta.nombre,SPACE(30)) as nomsector ,SUM(Boniciva) as Boniciva,SUM(Bonisiva) as Bonisiva,SUM(Bonificacion) as Bonificacion ,SUM(unidades) as Unidades,SUM(CanBultos) as CanBultos,SUM(internos) as Internos ,SUM(Vtakilos) as VtaKilos,SUM(VtaLitros) as VtaLit
+
+
+
+
+
+
+
+
 
 
 
@@ -2985,7 +2684,23 @@ ros,SUM(netosinbonificar) as netosinbonificar ,SUM(totalNG) as TotalNG,SUM(promo
 
 
 
+
+
+
+
+
+
+
+
 c_b) as nc_b ,SUM(Netogravado) as NetoGravado FROM &lcAlias LEFT JOIN EstRubro ON idrubro = EstRubro.id LEFT JOIN EstVdor ON idvendedor = EstVdor.id LEFT JOIN EstProducto ON idarticulo = EstProducto.id LEFT JOIN EstProveed ON idprovart= EstProveed.id LEF
+
+
+
+
+
+
+
+
 
 
 
@@ -3133,7 +2848,23 @@ T JOIN EstFletero ON idfletero = EstFletero.id LEFT JOIN EstCliente ON idctacte 
 
 
 
+
+
+
+
+
+
+
+
 to.peso ,EstProducto.codartprod ,IdProveedor,EstProveed.cnumero,EstProveed.cnombre ,idFletero,EstFletero.numero,EstFletero.nombre ,idVendedor,EstVdor.numero,EstVdor.nombre ,idCtacte,ctacte,nomcliente,idcategoria ,idrubro,EstRubro.numero,EstRubro.nombre ,
+
+
+
+
+
+
+
+
 
 
 
@@ -3281,8 +3012,24 @@ idvariedad,codvariedad,nomvariedad,cdireccion,sucursal,nomsucursal INTO CURSOR Z
 
 
 
+
+
+
+
+
+
+
+
 ctivo:  VENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 03-09-2025 08:56:23 , Error: SQL: no se encuentra la columna 'BONICIVA'. Linea : SELECT fecha ,Idarticulo,STR(NVL(EstProducto.numero,0)) as codigo,NVL(EstProducto.nombre,SPACE(30)) as articulo ,NVL(EstProducto.codalfa,'') as codalfa ,NVL(EstProducto.ides
+
+
+
+
+
+
+
+
 
 
 
@@ -3428,7 +3175,23 @@ tado,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstProv
 
 
 
+
+
+
+
+
+
+
+
 L(EstVdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,NVL(EstCliente.cnumero,'') as ctacte, NVL(EstCliente.cnombre,SPACE(30)) as nomcliente ,idrubro,NVL(EstRubro.numero,0) as codrubro,NVL(EstRubro.nombre ,SPACE(30)) as nomrubro ,idvariedad,NVL(EstVariedad
+
+
+
+
+
+
+
+
 
 
 
@@ -3574,7 +3337,23 @@ L(EstVdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,NVL(EstCliente.cnumero,'') 
 
 
 
+
+
+
+
+
+
+
+
 mbre,SPACE(30)) as nomsector ,SUM(Boniciva) as Boniciva,SUM(Bonisiva) as Bonisiva,SUM(Bonificacion) as Bonificacion ,SUM(unidades) as Unidades,SUM(CanBultos) as CanBultos,SUM(internos) as Internos ,SUM(Vtakilos) as VtaKilos,SUM(VtaLitros) as VtaLitros,SU
+
+
+
+
+
+
+
+
 
 
 
@@ -3720,7 +3499,23 @@ M(netosinbonificar) as netosinbonificar ,SUM(totalNG) as TotalNG,SUM(promocion) 
 
 
 
+
+
+
+
+
+
+
+
 s nc_b ,SUM(Netogravado) as NetoGravado FROM &lcAlias LEFT JOIN EstRubro ON idrubro = EstRubro.id LEFT JOIN EstVdor ON idvendedor = EstVdor.id LEFT JOIN EstProducto ON idarticulo = EstProducto.id LEFT JOIN EstProveed ON idprovart= EstProveed.id LEFT JOIN
+
+
+
+
+
+
+
+
 
 
 
@@ -3866,7 +3661,23 @@ s nc_b ,SUM(Netogravado) as NetoGravado FROM &lcAlias LEFT JOIN EstRubro ON idru
 
 
 
+
+
+
+
+
+
+
+
 clasevalor,cuit ,preunitario,Idarticulo,EstProducto.numero,EstProducto.nombre,pesable,EstProducto.peso ,EstProducto.codartprod ,IdProveedor,EstProveed.cnumero,EstProveed.cnombre ,idFletero,EstFletero.numero,EstFletero.nombre ,idVendedor,EstVdor.numero,Es
+
+
+
+
+
+
+
+
 
 
 
@@ -4012,8 +3823,24 @@ tVdor.nombre ,idCtacte,ctacte,nomcliente,idcategoria ,idrubro,EstRubro.numero,Es
 
 
 
+
+
+
+
+
+
+
+
 registro:          1  DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000J4ZT021X.TMP Ultimo Control activo:  VENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 03-09-2025 09:04:15 , Error: SQL: no se encuentra la columna 'IDMAOPERA'. Linea : SELECT fecha ,Idarticulo,STR(NVL(EstProducto.numero,0)) as codigo,NVL(EstProducto.nombre,SPACE(30)) as articulo ,NVL(EstProducto.codalfa,'') as codalfa ,NVL(EstProducto.ide
+
+
+
+
+
+
+
+
 
 
 
@@ -4157,7 +3984,23 @@ stado,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstPro
 
 
 
+
+
+
+
+
+
+
+
 VL(EstVdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,NVL(EstCliente.cnumero,'') as ctacte, NVL(EstCliente.cnombre,SPACE(30)) as nomcliente ,idrubro,NVL(EstRubro.numero,0) as codrubro,NVL(EstRubro.nombre ,SPACE(30)) as nomrubro ,idvariedad,NVL(EstVarieda
+
+
+
+
+
+
+
+
 
 
 
@@ -4301,7 +4144,23 @@ d.numero,0) as codvariedad,NVL(EstVariedad.nombre,SPACE(30)) as nomvariedad ,Idc
 
 
 
+
+
+
+
+
+
+
+
 ombre,SPACE(30)) as nomsector ,SUM(netosinbonificar) as netosinbonificar,SUM(internos) as Internos ,SUM(Bonisiva) as Bonisiva,SUM(Bonificacion) as Bonificacion ,SUM(Convenio) as Convenio,SUM(Convsiva) as Convsiva ,SUM(unidades) as Unidades,SUM(CanBultos)
+
+
+
+
+
+
+
+
 
 
 
@@ -4445,7 +4304,23 @@ ombre,SPACE(30)) as nomsector ,SUM(netosinbonificar) as netosinbonificar,SUM(int
 
 
 
+
+
+
+
+
+
+
+
 o) as NetoGravado FROM &lcAlias LEFT JOIN EstRubro ON idrubro = EstRubro.id LEFT JOIN EstVdor ON idvendedor = EstVdor.id LEFT JOIN EstProducto ON idarticulo = EstProducto.id LEFT JOIN EstProveed ON idprovart= EstProveed.id LEFT JOIN EstFletero ON idflete
+
+
+
+
+
+
+
+
 
 
 
@@ -4589,7 +4464,23 @@ ro = EstFletero.id LEFT JOIN EstCliente ON idctacte = EstCliente.id LEFT JOIN Es
 
 
 
+
+
+
+
+
+
+
+
 itario,Idarticulo,EstProducto.numero,EstProducto.nombre,pesable,EstProducto.peso ,EstProducto.codartprod ,IdProveedor,EstProveed.cnumero,EstProveed.cnombre ,idFletero,EstFletero.numero,EstFletero.nombre ,idVendedor,EstVdor.numero,EstVdor.nombre ,idCtacte
+
+
+
+
+
+
+
+
 
 
 
@@ -4733,8 +4624,24 @@ itario,Idarticulo,EstProducto.numero,EstProducto.nombre,pesable,EstProducto.peso
 
 
 
+
+
+
+
+
+
+
+
 DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000J4ZT0242.TMP Ultimo Control activo:  VENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 03-09-2025 09:09:04 , Error: SQL: no se encuentra la columna 'PESABLE'. Linea : SELECT fecha ,Idarticulo,STR(NVL(EstProducto.numero,0)) as codigo,NVL(EstProducto.nombre,SPACE(30)) as articulo ,NVL(EstProducto.codalfa,'') as codalfa ,NVL(EstProducto.idest
+
+
+
+
+
+
+
+
 
 
 
@@ -4876,7 +4783,23 @@ ado,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstProve
 
 
 
+
+
+
+
+
+
+
+
 (EstVdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,NVL(EstCliente.cnumero,'') as ctacte, NVL(EstCliente.cnombre,SPACE(30)) as nomcliente ,idrubro,NVL(EstRubro.numero,0) as codrubro,NVL(EstRubro.nombre ,SPACE(30)) as nomrubro ,idvariedad,NVL(EstVariedad.
+
+
+
+
+
+
+
+
 
 
 
@@ -5018,7 +4941,23 @@ numero,0) as codvariedad,NVL(EstVariedad.nombre,SPACE(30)) as nomvariedad ,Idcov
 
 
 
+
+
+
+
+
+
+
+
 bre,SPACE(30)) as nomsector ,SUM(netosinbonificar) as netosinbonificar,SUM(internos) as Internos ,SUM(Bonisiva) as Bonisiva,SUM(Bonificacion) as Bonificacion ,SUM(Convenio) as Convenio,SUM(Convsiva) as Convsiva ,SUM(unidades) as Unidades,SUM(CanBultos) a
+
+
+
+
+
+
+
+
 
 
 
@@ -5160,7 +5099,23 @@ s CanBultos ,SUM(Vtakilos) as VtaKilos,SUM(VtaLitros) as VtaLitros ,SUM(ImporteF
 
 
 
+
+
+
+
+
+
+
+
  as NetoGravado FROM &lcAlias LEFT JOIN EstRubro ON idrubro = EstRubro.id LEFT JOIN EstVdor ON idvendedor = EstVdor.id LEFT JOIN EstProducto ON idarticulo = EstProducto.id LEFT JOIN EstProveed ON idprovart= EstProveed.id LEFT JOIN EstFletero ON idfletero
+
+
+
+
+
+
+
+
 
 
 
@@ -5302,7 +5257,23 @@ s CanBultos ,SUM(Vtakilos) as VtaKilos,SUM(VtaLitros) as VtaLitros ,SUM(ImporteF
 
 
 
+
+
+
+
+
+
+
+
 o ,EstProducto.codartprod ,idprovart,EstProveed.cnumero,EstProveed.cnombre ,idFletero,EstFletero.numero,EstFletero.nombre ,idVendedor,EstVdor.numero,EstVdor.nombre ,idCtacte,EstCliente.cnumero,EstCliente.cnombre ,idrubro,EstRubro.numero,EstRubro.nombre ,
+
+
+
+
+
+
+
+
 
 
 
@@ -5444,8 +5415,24 @@ idvariedad,EstVariedad.numero,EstVariedad.nombre ,Idcovertura,EstCover.numero,Es
 
 
 
+
+
+
+
+
+
+
+
 o:          1  DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000J4ZT0266.TMP Ultimo Control activo:  VENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 03-09-2025 09:10:24 , Error: SQL: no se encuentra la columna 'NUMERO'. Linea : SELECT fecha ,Idarticulo,STR(NVL(EstProducto.numero,0)) as codigo,NVL(EstProducto.nombre,SPACE(30)) as articulo ,NVL(EstProducto.codalfa,'') as codalfa ,NVL(EstProducto.idesta
+
+
+
+
+
+
+
+
 
 
 
@@ -5585,7 +5572,23 @@ do,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstProvee
 
 
 
+
+
+
+
+
+
+
+
 EstVdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,NVL(EstCliente.cnumero,'') as ctacte, NVL(EstCliente.cnombre,SPACE(30)) as nomcliente ,idrubro,NVL(EstRubro.numero,0) as codrubro,NVL(EstRubro.nombre ,SPACE(30)) as nomrubro ,idvariedad,NVL(EstVariedad.n
+
+
+
+
+
+
+
+
 
 
 
@@ -5725,7 +5728,23 @@ umero,0) as codvariedad,NVL(EstVariedad.nombre,SPACE(30)) as nomvariedad ,Idcove
 
 
 
+
+
+
+
+
+
+
+
 re,SPACE(30)) as nomsector ,SUM(netosinbonificar) as netosinbonificar,SUM(internos) as Internos ,SUM(Bonisiva) as Bonisiva,SUM(Bonificacion) as Bonificacion ,SUM(Convenio) as Convenio,SUM(Convsiva) as Convsiva ,SUM(unidades) as Unidades,SUM(CanBultos) as
+
+
+
+
+
+
+
+
 
 
 
@@ -5865,7 +5884,23 @@ re,SPACE(30)) as nomsector ,SUM(netosinbonificar) as netosinbonificar,SUM(intern
 
 
 
+
+
+
+
+
+
+
+
 as NetoGravado FROM &lcAlias LEFT JOIN EstRubro ON idrubro = EstRubro.id LEFT JOIN EstVdor ON idvendedor = EstVdor.id LEFT JOIN EstProducto ON idarticulo = EstProducto.id LEFT JOIN EstProveed ON idprovart= EstProveed.id LEFT JOIN EstFletero ON idfletero 
+
+
+
+
+
+
+
+
 
 
 
@@ -6005,7 +6040,23 @@ as NetoGravado FROM &lcAlias LEFT JOIN EstRubro ON idrubro = EstRubro.id LEFT JO
 
 
 
+
+
+
+
+
+
+
+
 Producto.idestado,comision ,idprovart,EstProveed.cnumero,EstProveed.cnombre ,idFletero,EstFletero.numero,EstFletero.nombre ,idVendedor,EstVdor.numero,EstVdor.nombre ,idCtacte,EstCliente.cnumero,EstCliente.cnombre ,idrubro,EstRubro.numero,EstRubro.nombre 
+
+
+
+
+
+
+
+
 
 
 
@@ -6145,8 +6196,24 @@ Producto.idestado,comision ,idprovart,EstProveed.cnumero,EstProveed.cnombre ,idF
 
 
 
+
+
+
+
+
+
+
+
 ro:          1  DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000J4ZT028A.TMP Ultimo Control activo:  VENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 03-09-2025 09:14:53 , Error: SQL: no se encuentra la columna 'NUMERO'. Linea : SELECT fecha ,Idarticulo,STR(NVL(EstProducto.numero,0)) as codigo,NVL(EstProducto.nombre,SPACE(30)) as articulo ,NVL(EstProducto.codalfa,'') as codalfa ,NVL(EstProducto.idesta
+
+
+
+
+
+
+
+
 
 
 
@@ -6284,7 +6351,23 @@ do,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstProvee
 
 
 
+
+
+
+
+
+
+
+
 EstVdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,NVL(EstCliente.cnumero,'') as ctacte, NVL(EstCliente.cnombre,SPACE(30)) as nomcliente ,idrubro,NVL(EstRubro.numero,0) as codrubro,NVL(EstRubro.nombre ,SPACE(30)) as nomrubro ,idvariedad,NVL(EstVariedad.n
+
+
+
+
+
+
+
+
 
 
 
@@ -6422,7 +6505,23 @@ umero,0) as codvariedad,NVL(EstVariedad.nombre,SPACE(30)) as nomvariedad ,Idcove
 
 
 
+
+
+
+
+
+
+
+
 re,SPACE(30)) as nomsector ,SUM(netosinbonificar) as netosinbonificar,SUM(internos) as Internos ,SUM(Bonisiva) as Bonisiva,SUM(Bonificacion) as Bonificacion ,SUM(Convenio) as Convenio,SUM(Convsiva) as Convsiva ,SUM(unidades) as Unidades,SUM(CanBultos) as
+
+
+
+
+
+
+
+
 
 
 
@@ -6560,7 +6659,23 @@ re,SPACE(30)) as nomsector ,SUM(netosinbonificar) as netosinbonificar,SUM(intern
 
 
 
+
+
+
+
+
+
+
+
 ) as nc_b ,SUM(Netogravado) as NetoGravado FROM &lcAlias LEFT JOIN EstRubro ON idrubro = EstRubro.id LEFT JOIN EstVdor ON idvendedor = EstVdor.id LEFT JOIN EstProducto ON idarticulo = EstProducto.id LEFT JOIN EstProveed ON idprovart= EstProveed.id LEFT J
+
+
+
+
+
+
+
+
 
 
 
@@ -6698,7 +6813,23 @@ OIN EstFletero ON idfletero = EstFletero.id LEFT JOIN EstCliente ON idctacte = E
 
 
 
+
+
+
+
+
+
+
+
 bre ,EstProducto.codalfa,EstProducto.idestado,comision ,idprovart,EstProveed.cnumero,EstProveed.cnombre ,idFletero,EstFletero.numero,EstFletero.nombre ,idVendedor,EstVdor.numero,EstVdor.nombre ,idCtacte,EstCliente.cnumero,EstCliente.cnombre ,idrubro,EstR
+
+
+
+
+
+
+
+
 
 
 
@@ -6836,8 +6967,24 @@ ubro.numero,EstRubro.nombre ,idvariedad,EstVariedad.numero,EstVariedad.nombre ,I
 
 
 
+
+
+
+
+
+
+
+
 vo: ESTCLIENTE Ultimo registro:          1  DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000J4ZT02AE.TMP Ultimo Control activo:  VENTASPORFECHA.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 03-09-2025 09:18:37 , Error: SQL: no se encuentra la columna 'NUMERO'. Linea : SELECT fecha ,Idarticulo,STR(NVL(EstProducto.numero,0)) as codigo,NVL(EstProducto.nombre,SPACE(30)) as articulo ,NVL(EstProducto.codalfa,'') as codalfa ,NVL(EstProducto.idesta
+
+
+
+
+
+
+
+
 
 
 
@@ -6973,7 +7120,23 @@ do,1) as idestado,comision ,idprovart,EstProveed.cnumero as CodProvArt,EstProvee
 
 
 
+
+
+
+
+
+
+
+
 EstVdor.nombre,SPACE(30)) as nomvendedor ,idCtacte,NVL(EstCliente.cnumero,'') as ctacte, NVL(EstCliente.cnombre,SPACE(30)) as nomcliente ,idrubro,NVL(EstRubro.numero,0) as codrubro,NVL(EstRubro.nombre ,SPACE(30)) as nomrubro ,idvariedad,NVL(EstVariedad.n
+
+
+
+
+
+
+
+
 
 
 
@@ -7109,7 +7272,23 @@ umero,0) as codvariedad,NVL(EstVariedad.nombre,SPACE(30)) as nomvariedad ,Idcove
 
 
 
+
+
+
+
+
+
+
+
  Convenio,SUM(Convsiva) as Convsiva ,SUM(unidades) as Unidades,SUM(CanBultos) as CanBultos ,SUM(Vtakilos) as VtaKilos,SUM(VtaLitros) as VtaLitros ,SUM(ImporteFinal) as ImporteFinal ,SUM(promocion) as promocion ,SUM(costosiva) as CostoSiva,SUM(costociva) 
+
+
+
+
+
+
+
+
 
 
 
@@ -7245,7 +7424,23 @@ as Costociva ,SUM(fac_a) as fac_a,SUM(nc_a) as nc_a,SUM(fac_b) as fac_b,SUM(nc_b
 
 
 
+
+
+
+
+
+
+
+
 rticulo = EstProducto.id LEFT JOIN EstProveed ON idprovart= EstProveed.id LEFT JOIN EstFletero ON idfletero = EstFletero.id LEFT JOIN EstCliente ON idctacte = EstCliente.id LEFT JOIN EstSectorVta ON idsector = EstSectorVta.id LEFT JOIN EstCover ON idcove
+
+
+
+
+
+
+
+
 
 
 
@@ -7381,7 +7576,23 @@ rtura = EstCover.id GROUP BY fecha,Idarticulo,EstProducto.numero,EstProducto.nom
 
 
 
+
+
+
+
+
+
+
+
 ero,EstVdor.nombre ,idCtacte,EstCliente.cnumero,EstCliente.cnombre ,idrubro,EstRubro.numero,EstRubro.nombre ,idvariedad,EstVariedad.numero,EstVariedad.nombre ,Idcovertura ,idsector,sectorruta INTO CURSOR ZsrAuxiliar READWRITE Error :       1806 Ultimo Al
+
+
+
+
+
+
+
+
 
 
 
@@ -7517,8 +7728,24 @@ ias Activo: ESTCLIENTE Ultimo registro:          1  DBF: C:\USERS\MARCOS\APPDATA
 
 
 
+
+
+
+
+
+
+
+
 timo Control activo:  LISTAPRECIO.IMPRIMIR_VISTAPREVIA1.IMPRESORA.CLICK
 05-09-2025 13:42:41 , Error: El archivo 'csrcursor.dbf' no existe. Linea : SELECT * FROM CsrCursor ORDER BY idmaopera INTO CURSOR Csrauxiliar READWRITE Error :          1 Ultimo Alias Activo: CSRRENDIFLE Ultimo registro:          1  DBF: C:\USERS\MARCOS\
+
+
+
+
+
+
+
+
 
 
 
@@ -7650,8 +7877,24 @@ APPDATA\LOCAL\TEMP\00008QA100HG.TMP Ultimo Control activo:  RINDEARQUEO_V2.CONTE
 
 
 
+
+
+
+
+
+
+
+
 trol activo:  RINDEARQUEO_V2.INIT
 11-12-2025 12:02:08 , Error: No se encuentra la variable 'LNIDARTICULO'. Linea : Where idarticulo=<<lnidarticulo>> Error :         12 Ultimo Alias Activo: CSRCUERPROMO Ultimo registro:          1  DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000A8SP005B.TMP 
+
+
+
+
+
+
+
+
 
 
 
@@ -7780,7 +8023,23 @@ Ultimo Control activo:  ABMPROMOCION.CMDBORRAR.CLICK
 
 
 
+
+
+
+
+
+
+
+
 16-12-2025 15:31:05 , Error: No se encuentra la propiedad TOPECF. Linea : THIS.TOPecf = THISFORM.TOPECF Error :       1734 Ultimo Alias Activo:  Ultimo registro:          0  DBF:  Ultimo Control activo:  ABMCTACTE.CONTENEDOR1.PFRAME1.PAGE1.COMMAND1.CLICK
+
+
+
+
+
+
+
+
 
 
 
@@ -7900,8 +8159,24 @@ Ultimo Control activo:  ABMPROMOCION.CMDBORRAR.CLICK
 
 
 
+
+
+
+
+
+
+
+
 ND1.CLICK
 16-12-2025 15:56:56 , Error: No se encuentra la variable 'OCONSTANCIACUIT'. Linea : IF NOT ISNULL(oConstanciaCuit) Error :         12 Ultimo Alias Activo: CSRCTACTE Ultimo registro:         -1  DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000VFNT02A9.TMP Ult
+
+
+
+
+
+
+
+
 
 
 
@@ -8017,8 +8292,24 @@ imo Control activo:  ABMCTACTE.CONTENEDOR1.PFRAME1.PAGE1.COMMAND1.CLICK
 
 
 
+
+
+
+
+
+
+
+
 imo Control activo:  ABMCTACTE.CONTENEDOR1.PFRAME1.PAGE1.COMMAND1.CLICK
 16-12-2025 16:02:00 , Error: No se encuentra la variable 'OCONSTANCIACUIT'. Linea : IF NOT ISNULL(oConstanciaCuit) Error :         12 Ultimo Alias Activo: CSRCTACTE Ultimo registro:         -1  DBF: C:\USERS\MARCOS\APPDATA\LOCAL\TEMP\0000VFNT02CC.TMP Ult
+
+
+
+
+
+
+
+
 
 
 
@@ -8130,8 +8421,24 @@ imo Control activo:  ABMCTACTE.CONTENEDOR1.PFRAME1.PAGE1.COMMAND1.CLICK
 
 
 
+
+
+
+
+
+
+
+
 H00GS.TMP Ultimo Control activo:  ABMCTACTE.CONTENEDOR1.PFRAME1.PAGE1.COMMAND1.CLICK
 16-12-2025 16:33:34 , Error: No se encuentra la propiedad LOCALIDAD_ODATA_ALTA. Linea : oCtacteObjeto.Localidad_odata_alta(loRefLocalidad ,clocalidad, cCodPostal ,cProvincia) Error :       1734 Ultimo Alias Activo: CSRLOCALIDAD Ultimo registro:          
+
+
+
+
+
+
+
+
 
 
 
@@ -8239,8 +8546,24 @@ H00GS.TMP Ultimo Control activo:  ABMCTACTE.CONTENEDOR1.PFRAME1.PAGE1.COMMAND1.C
 
 
 
+
+
+
+
+
+
+
+
 NEDOR1.PFRAME1.PAGE1.COMMAND1.CLICK
 16-12-2025 16:43:46 , Error: El valor, tipo o número de argumentos no es válido para la función. Linea : IF UPPER(Ocursor.alias) = UPPER(lcalias) Error :         11 Ultimo Alias Activo: CSRLOCALIDAD Ultimo registro:         -1  DBF: C:\USERS\MARCOS\APPDA
+
+
+
+
+
+
+
+
 
 
 
@@ -8344,8 +8667,24 @@ TA\LOCAL\TEMP\0000PUKP00IE.TMP Ultimo Control activo:  ABMCTACTE.CONTENEDOR1.PFR
 
 
 
+
+
+
+
+
+
+
+
 TA\LOCAL\TEMP\0000PPU1002S.TMP Ultimo Control activo:  ABMCTACTE.CONTENEDOR1.PFRAME1.PAGE1.COMMAND1.CLICK
 25-03-2026 16:24:14 , Error: Código de excepción OLE IDispatch 0 de ADODB.Recordset: No se puede utilizar la conexión para realizar esta operación. Está cerrada o no es válida en este contexto.. Linea : Orslista.ActiveConnection = loConnDataSource Error 
+
+
+
+
+
+
+
+
 
 
 
@@ -8445,8 +8784,24 @@ TA\LOCAL\TEMP\0000PPU1002S.TMP Ultimo Control activo:  ABMCTACTE.CONTENEDOR1.PFR
 
 
 
+
+
+
+
+
+
+
+
 l activo:  PIDOCAEA.TIMER1.TIMER
 15-04-2026 10:14:16 , Error: No se encuentra el alias 'CSRPRODUCTO'. Linea : this.controlsource=this.parent.controlsourcetxtid Error :         13 Ultimo Alias Activo:  Ultimo registro:          0  DBF:  Ultimo Control activo:  ABMPRODUCTO.CONTENEDOR1.PFR
+
+
+
+
+
+
+
+
 
 
 
@@ -8542,8 +8897,24 @@ AME1.PAGE1.KITBUSCAOALTAENABM1.TXTID.INIT
 
 
 
+
+
+
+
+
+
+
+
 :       1429 Ultimo Alias Activo:  Ultimo registro:          0  DBF:  Ultimo Control activo:  MAIN
 16-04-2026 11:32:59 , Error: El archivo 'csrcabefac.dbf' no existe. Linea : SELECT CsrCabefac.* ,CAST(0 as int) as idctavta1,00000000.00 as ivari1,CAST(0 as n(12,2)) as Basegra1,000.00 as tasa1 ,CAST(0 as int) as idctavta2,00000000.00 as ivari2,CAST(0 as
+
+
+
+
+
+
+
+
 
 
 
@@ -8633,7 +9004,23 @@ AME1.PAGE1.KITBUSCAOALTAENABM1.TXTID.INIT
 
 
 
+
+
+
+
+
+
+
+
 dctavta5,00000000.00 as ivari5,CAST(0 as n(12,2)) as Basegra5,000.00 as tasa5 ,000000000.00 as Baseexe,00 as copiatkt ,SPACE(10) as nomrete1,00000000.00 as retencion1,000000000.00 as Baserete1,000.00 as tasarete1 ,SPACE(10) as nomrete2,00000000.00 as ret
+
+
+
+
+
+
+
+
 
 
 
@@ -8723,7 +9110,23 @@ encion2,000000000.00 as Baserete2,000.00 as tasarete2 ,SPACE(10) as nomrete3,000
 
 
 
+
+
+
+
+
+
+
+
  as nomrete5,00000000.00 as retencion5,000000000.00 as Baserete5,000.00 as tasarete5 ,00000000.00 as BaseInterno,000000000.00 as BaseDescto,00000000.00 as BaseGra,00000000.00 as BaseIva ,00000000.00 as BaseNocatego,00000000.00 as Perceibto1,00000000.00 a
+
+
+
+
+
+
+
+
 
 
 
@@ -8813,7 +9216,23 @@ s Perceibto2,00000000.00 as SubtotSiva,SPACE(3) as subnumero ,SPACE(25) as subcn
 
 
 
+
+
+
+
+
+
+
+
 ) as Vencimien,00000000.00 as BaseDesctoSiva ,'0' as facturacosto,0 as SolicitaDNI,SPACE(2) as TipoCbte, SPACE(29) as CAECheck ,SPACE(20) as NomProvincia,CAST(0 as i) as idpedmobile,0 as autodec567 ,SPACE(2) as categoiva,CAST(0 as n(16,2)) as PerceIVA532
+
+
+
+
+
+
+
+
 
 
 
@@ -8903,8 +9322,24 @@ s Perceibto2,00000000.00 as SubtotSiva,SPACE(3) as subnumero ,SPACE(25) as subcn
 
 
 
+
+
+
+
+
+
+
+
 ivo:  DEBCREDFISCAL.CMDBUSCAR.CLICK
 31-07-2026 19:28:11 , Error: No se encuentra el alias 'CSRIMPRIMIR'. Linea : SELECT CsrImprimir Error :         13 Ultimo Alias Activo: CSRCOMPVENTA Ultimo registro:          1  DBF: C:\USERS\USUARIO\APPDATA\LOCAL\TEMP\0000FTHL001S.TMP Ultimo Control act
+
+
+
+
+
+
+
+
 
 
 
@@ -8990,8 +9425,24 @@ ivo:  DEBCREDFISCAL.CMDBUSCAR.CLICK
 
 
 
+
+
+
+
+
+
+
+
 0000HDL5013U.TMP Ultimo Control activo:  REGFACCPRA.CMDCONSULTA.CLICK
 22-09-2026 20:36:55 , Error: El valor, tipo o número de argumentos no es válido para la función. Linea : INSERT INTO CsrimpCue (grupo ,Campo001 ,Campo002 ,Campo003 ,Campo004 ,Campo005 ,Campo006 ,Campo007 ,Campo008, campo009, pos,Campo010,Campo011,Campo01
+
+
+
+
+
+
+
+
 
 
 
@@ -9073,7 +9524,23 @@ ivo:  DEBCREDFISCAL.CMDBUSCAR.CLICK
 
 
 
+
+
+
+
+
+
+
+
 civa,11,2),RECNO('CsrAuxCuerfac') ,LTRIM(STR(CsrAuxCuerfac.Unibulto,11)),lcBultos,STR(CsrauxCuerfac.preunita,11,2)) Error :         11 Ultimo Alias Activo: CSRAUXCUERFAC Ultimo registro:          1  DBF: C:\USERS\USUARIO\APPDATA\LOCAL\TEMP\0000HDL501UI.T
+
+
+
+
+
+
+
+
 
 
 
@@ -9170,8 +9637,24 @@ MP Ultimo Control activo:  REGFACCPRA.CMDIMPRIMIR.CLICK
 
 
 
+
+
+
+
+
+
+
+
 vo: NOMBRE ABMPROMOCIONUNIF._TEXTBOX1.KEYPRESS
 16-11-2026 10:44:32 , Error: No se encuentra el alias 'CSRCABEPROMOPUB'. Linea : repl &lcagrabar with &lcdatograbar in (this.calias) Error :         13 Ultimo Alias Activo: CSRCUERPROMOPUB Ultimo registro:         -1  DBF: C:\USERS\USUARIO\APPDATA\LOCAL\
+
+
+
+
+
+
+
+
 
 
 
@@ -9216,3 +9699,23 @@ TEMP\0000S9VT00MB.TMP Ultimo Control activo:  ABMPROMOCIONUNIF.CONTENEDOR1.PFRAM
 09-12-2026 08:34:52 , Conectando DSN
 09-12-2026 08:34:53 , Leyendo empresa
 09-12-2026 08:34:54 , Cargando Login
+12/15/26 19:45:06 , Cargando procedimientos
+12/15/26 19:45:07 , Cargando clases
+12/15/26 19:45:10 , Inicializando objetos publicos
+15-12-2026 19:45:11 , Cargando configuraciones de terminal
+15-12-2026 19:45:11 , Verificando OCX
+15-12-2026 19:45:12 , Acceso al sistema, antes de autenticar
+15-12-2026 19:45:12 , Obteniendo conexion a servidor
+15-12-2026 19:47:17 , Conectando DSN
+15-12-2026 19:47:20 , Leyendo empresa
+15-12-2026 19:47:21 , Cargando Login
+16-12-2026 07:54:57 , Cargando procedimientos
+16-12-2026 07:54:57 , Cargando clases
+16-12-2026 07:54:58 , Inicializando objetos publicos
+16-12-2026 07:54:59 , Cargando configuraciones de terminal
+16-12-2026 07:55:00 , Verificando OCX
+16-12-2026 07:55:00 , Acceso al sistema, antes de autenticar
+16-12-2026 07:55:00 , Obteniendo conexion a servidor
+16-12-2026 07:55:03 , Conectando DSN
+16-12-2026 07:55:04 , Leyendo empresa
+16-12-2026 07:55:04 , Cargando Login

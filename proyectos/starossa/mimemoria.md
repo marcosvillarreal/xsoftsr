@@ -1,6 +1,7 @@
 # Memoria del proyecto Santa Rossa
 
 ## Reglas de trabajo
+- **Formularios (`.scx`):** cómo leerlos y editarlos está en `claude\LEER_SCX.md`; el lector es `claude\dump_scx.ps1` (15/12/2026).
 - **Datos de la base de datos:** se leen de `CFCONFIG.INI` del proyecto, sin pedirlos ni escribirlos en el chat (servidor, usuario, contraseña) y sin mostrar su contenido. Los scripts los leen al ejecutarse; no se guardan en archivos ni en esta memoria.
 
 ## Descuento por pago en efectivo (regfacvtapub + pidoefectivo)
